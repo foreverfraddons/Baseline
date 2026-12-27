@@ -2,7 +2,7 @@
 ## Title: |cffe0a87fBaseline|r
 ## Notes: Before a fight: which of your buffs, foods, elixirs and weapon buffs are missing, one click each. A flat line means ready. In a fight your casts run down the line, with a helper that loads the next one.
 ## Author: Fatedfr
-## Version: 0.4.1
+## Version: 0.4.2
 ## SavedVariables: BaselineDB
 ## IconTexture: Interface\AddOns\Baseline\Media\icon
 ## OptionalDeps: CommandCenter
