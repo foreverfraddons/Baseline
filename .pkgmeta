@@ -1,0 +1,9 @@
+package-as: Baseline
+
+move-folders:
+  Baseline/Baseline: Baseline
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github

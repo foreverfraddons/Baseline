@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: |cffe0a87fBaseline|r
+## Notes: Before a fight: which of your buffs, foods, elixirs and weapon buffs are missing, one click each. A flat line means ready.
+## Author: Fatedfr
+## Version: 0.1.0
+## SavedVariables: BaselineDB
+## IconTexture: Interface\AddOns\Baseline\Media\icon
+## OptionalDeps: CommandCenter
+## X-License: All rights reserved
+
+Kit\Core.lua
+Kit\Widgets.lua
+Kit\Arrange.lua
+Kit\Window.lua
+Check.lua
+Main.lua
